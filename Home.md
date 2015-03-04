@@ -8,3 +8,5 @@ zruší se prázdnou řádkou a nebere na vědomí \n
 
 1. item 1
 2. item 2
+
+[Next page](https://github.com/Vlada47/TI_semestralka/wiki/Next-page)
