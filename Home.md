@@ -1,0 +1,10 @@
+# Welcome to the TI_semestralka wiki!
+***
+> blockquote
+zruší se prázdnou řádkou a nebere na vědomí \n
+
+* item
+* item
+
+1. item 1
+2. item 2
